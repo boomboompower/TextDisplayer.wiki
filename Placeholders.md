@@ -3,7 +3,7 @@ Information regarding placeholders
 ## Introduction
 What are placeholders? They are specific messages that get replaced with other things. Such as how `{USERNAME}` will be replaced with the players username.
 
-Developers can easily add their own placeholders, a tutorial is listed below.
+Developers can easily add their own placeholders, a tutorial is listed below. It is important to know that any loaded-in placeholders are called last, meaning after custom placeholders will be used AFTER the built-in ones are done, this may change in the future.
 
 ## Built in placeholders
 Below is a list of all default placeholders
@@ -65,14 +65,24 @@ Lets show an example of a placeholder that might be updated.
 public class MyClass {
 
     private Placeholder myPlaceholder;
+    private int aNumber = 0;
 
     public MyClass() {
-        myPlaceholder = new Placeholder("type", Minecraft.getMinecraft().thePlayer.getName());
+        /*
+         * First argument is the placeholder, in this case
+         * it would become {NUMBER}. Second argument is what it
+         * be replaced with by default. We are setting it as 0.
+         */
+        myPlaceholder = new Placeholder("number", 0);
     }
 
+    /*
+     * Updates every tick, so the text will be updated 20
+     * times a second, the change will be noticeable.
+     */
     @SubscribeEvent
     public void onTick(TickEvent.ClientTickEvent event) {
-        myPlaceholder.setReplacement(event.type); // Will set the replacement as the tick type
+        myPlaceholder.setReplacement(this.aNumber++ < 1000 ? this.aNumber++ : this.aNumber = 0); // Will set the replacement as an incrementing number that will be set to 0 if it goes over 1000
     }
 }
 ```
