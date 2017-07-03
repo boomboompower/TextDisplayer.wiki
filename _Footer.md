@@ -1,1 +1,1 @@
-TextDisplayer documentation was last updated for version **1.0**.
+TextDisplayer documentation was last updated for version **1.1**.
