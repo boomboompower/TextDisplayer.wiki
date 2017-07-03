@@ -5,6 +5,9 @@ What are placeholders? They are specific messages that get replaced with other t
 
 Developers can easily add their own placeholders, a tutorial is listed below. It is important to know that any loaded-in placeholders are called last, meaning after custom placeholders will be used AFTER the built-in ones are done, this may change in the future.
 
+## List of mods that register custom Placeholders
+* [SkywarsAddon](https://github.com/boomboompower/TD-SkywarsAddon)
+
 ## Built in placeholders
 Below is a list of all default placeholders
 ```
