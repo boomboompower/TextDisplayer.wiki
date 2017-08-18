@@ -1,7 +1,7 @@
 
 [About](https://github.com/boomboompower/TextDisplayer/wiki/About)
 
-[MessageParsers](https://github.com/boomboompower/TextDisplayer/wiki/Home#MessageParsers)
+[MessageParsers](https://github.com/boomboompower/TextDisplayer/wiki#messageparsers)
 
 ***
 
