@@ -43,6 +43,7 @@ Some CPS (Clicks-per-second) related placeholders - [Source](https://github.com/
 {LEFT_CPS} - Left mouse button CPS
 {CPS_LEFT} - Left mouse button CPS
 
+{RCPS} - Right mouse button CPS
 {RIGHT_CPS} - Right mouse button CPS
 {CPS_RIGHT} - Right mouse button CPS
 ```
@@ -86,7 +87,7 @@ The rest are inventory based
 ```
 
 ## Adding a custom MessageParser
-(As of **v1.2.0**) Once a class that extends MessageParser is made, it must be registered by calling the [MessageParser.addParser(MessageParser)](https://github.com/boomboompower/TextDisplayer/blob/c96dc996399fb7774b2c258b48f0efe5ba4d1649/src/main/java/me/boomboompower/textdisplayer/parsers/MessageParser.java#L59-L61) method
+(As of **v2.0**) Once a class that extends MessageParser is made, it must be registered by calling the [MessageParser.addParser(MessageParser)](https://github.com/boomboompower/TextDisplayer/blob/c96dc996399fb7774b2c258b48f0efe5ba4d1649/src/main/java/me/boomboompower/textdisplayer/parsers/MessageParser.java#L59-L61) method
 
 The following example will allow you to create a MessageParser to replace `{MESSAGE}` in TextDisplayer
 
@@ -106,4 +107,4 @@ public class CustomParser extends MessageParser {
 ```
 
 *Note*
-ParsedMessage requires that the key (in this case "MESSAGE") and replacement ("Hey you found my message!") **ARE NOT NULL OR EMPTY**. This will most likely change in the future however as of v1.2.0 this is how it acts
+ParsedMessage requires that the key (in this case "MESSAGE") and replacement ("Hey you found my message!") **ARE NOT NULL OR EMPTY**. This will most likely change in the future however as of v2.0 this is how it acts
