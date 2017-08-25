@@ -107,4 +107,7 @@ public class CustomParser extends MessageParser {
 ```
 
 *Note*
-ParsedMessage requires that the key (in this case "MESSAGE") and replacement ("Hey you found my message!") **ARE NOT NULL OR EMPTY**. This will most likely change in the future however as of v2.0 this is how it acts
+ParsedMessage requires that the key (in this case "MESSAGE") and replacement ("Hey you found my message!") **ARE NOT NULL OR EMPTY**. This will most likely change in the future however as of v2.0 this is how it acts.
+
+*Note 2*
+In your `#parse` method, do not return a new ParsedMessage instance, or else your MessageParser will not work. [Review here](https://github.com/boomboompower/TextDisplayer/blob/05d35cdcaeee71abab586697c67e9f5be578ef06/src/main/java/me/boomboompower/textdisplayer/parsers/MessageParser.java#L50-L58)
