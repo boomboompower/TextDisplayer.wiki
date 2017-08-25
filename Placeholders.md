@@ -1,4 +1,5 @@
-Information regarding placeholders
+## This page is outdated and only complies to v1.0. New documentation is located [here](https://github.com/boomboompower/TextDisplayer/wiki) - Placeholders may/may not still work in newer versions
+
 
 ## Introduction
 What are placeholders? They are specific messages that get replaced with other things. Such as how `{USERNAME}` will be replaced with the players username.
